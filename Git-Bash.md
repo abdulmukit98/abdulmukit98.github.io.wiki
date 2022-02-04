@@ -62,5 +62,10 @@ git merge "branch name"
 * then push main branch to remote repo
 ```
 git push
-no need -u since its already on server
+no need -u (upload) since its already on server
+```
+
+### remember password
+```
+git config credential.helper store
 ```
