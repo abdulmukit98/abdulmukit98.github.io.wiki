@@ -5,10 +5,9 @@ Install Git-Bash (https://git-scm.com/downloads)
 git config --global user.name "Your name"
 git config --global user.email "Your emaill"
 
-```
-* to remember password
-```
+to remember password
 git config credential.helper store
+
 ```
 
 ### Clone a repository
@@ -35,6 +34,8 @@ check what change is made
 ```
 git status
 git diff
+
+// press q to exit git diff
 ```
 
 ### Git push
