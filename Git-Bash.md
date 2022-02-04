@@ -5,7 +5,7 @@ Install Git-Bash (https://git-scm.com/downloads)
 git config --global user.name "Your name"
 git config --global user.email "Your emaill"
 
-to remember password
+//to remember password
 git config credential.helper store
 
 ```
@@ -69,4 +69,11 @@ git merge "branch name"
 ```
 git push
 no need -u (upload) since its already on server
+```
+
+### force pull
+```
+in git repository
+    git fetch --all
+    git reset --hard origin/master
 ```
