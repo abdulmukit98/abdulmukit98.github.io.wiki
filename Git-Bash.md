@@ -6,6 +6,11 @@ git config --global user.name "Your name"
 git config --global user.email "Your emaill"
 
 ```
+* to remember password
+```
+git config credential.helper store
+```
+
 ### Clone a repository
 ```
 git clone "repository url"
@@ -63,9 +68,4 @@ git merge "branch name"
 ```
 git push
 no need -u (upload) since its already on server
-```
-
-### remember password
-```
-git config credential.helper store
 ```
