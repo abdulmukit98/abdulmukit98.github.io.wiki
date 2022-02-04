@@ -15,7 +15,7 @@ git config credential.helper store
 git clone "repository url"
 git clone --branch "branchName" "branch url"
 
-EX:
+ex:
 git clone https://github.com/abdulmukit98/abdulmukit98.github.io.git
 git clone --branch orderPCB https://github.com/abdulmukit98/techshopJU.git
 ```
