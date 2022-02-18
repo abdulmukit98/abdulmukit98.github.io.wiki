@@ -1,4 +1,4 @@
-<font>Abdul Mukit</font>
-Department of Computer Science & Engineering
-Jahangirnagar University
-[abdulmukit98.github.io](https://abdulmkit98.github.io)
+<font>Abdul Mukit</font>                      <br>
+Department of Computer Science & Engineering  <br>
+Jahangirnagar University                      <br>
+[abdulmukit98.github.io](https://abdulmkit98.github.io)  <br>
