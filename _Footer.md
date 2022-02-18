@@ -1,4 +1,5 @@
 **Abdul Mukit**                               <br>
 Department of Computer Science & Engineering  <br>
 Jahangirnagar University                      <br>
-[abdulmukit98.github.io](https://abdulmkit98.github.io)  <br>
+Email: [abdulmukit.stu2016@juniv.edu](mailto:abdulmukit.stu2016@juniv.edu)   <br>
+[abdulmukit98.github.io](https://abdulmkit98.github.io)                      <br>
