@@ -2,7 +2,7 @@
 sudo mount -t vboxsf <host folder> <guest folder>
 
 Ex 
-cd Desktop     /share folder in Desktop/
+cd Desktop     //share folder is in Desktop
 sudo mount -t vboxsf Transmit share
 ```
 
