@@ -2,4 +2,4 @@
 Department of Computer Science & Engineering  <br>
 Jahangirnagar University                      <br>
 Email: [abdulmukit.stu2016@juniv.edu](mailto:abdulmukit.stu2016@juniv.edu)   <br>
-[abdulmukit98.github.io](https://abdulmkit98.github.io)                      <br>
+Website: [abdulmukit98.github.io](https://abdulmkit98.github.io)                      <br>
