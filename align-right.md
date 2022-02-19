@@ -6,4 +6,4 @@
 </div>
 ```
 
-NB: CSS **style**  **script**  are ignored in github markdown. **Use direct attribute**
+NB: CSS **style** ,  **script**  are ignored in github markdown. **Use direct attribute**
