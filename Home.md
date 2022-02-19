@@ -4,6 +4,7 @@
 * [Jenkins Email](https://github.com/abdulmukit98/abdulmukit98.github.io/wiki/Jenkins)
 * ["master" to "main"](https://github.com/abdulmukit98/abdulmukit98.github.io/wiki/master-to-main)
 * [Virtualbox & Networking](https://github.com/abdulmukit98/abdulmukit98.github.io/wiki/Virtualbox-&-Networking)
+* [Alignment](https://github.com/abdulmukit98/abdulmukit98.github.io/wiki/align-right)
 
 
 ### Referrals
