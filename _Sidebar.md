@@ -1,5 +1,5 @@
 * [Home](https://github.com/abdulmukit98/abdulmukit98.github.io/wiki)
 * [Git Bash](https://github.com/abdulmukit98/abdulmukit98.github.io/wiki/Git-Bash)
-* [Jenkins](https://github.com/abdulmukit98/abdulmukit98.github.io/wiki/Jenkins)
+* [Jenkins Email](https://github.com/abdulmukit98/abdulmukit98.github.io/wiki/Jenkins)
 * ['master' to 'main'](https://github.com/abdulmukit98/abdulmukit98.github.io/wiki/master-to-main)
 * [Vbox & Networking](https://github.com/abdulmukit98/abdulmukit98.github.io/wiki/Virtualbox-&-Networking)
