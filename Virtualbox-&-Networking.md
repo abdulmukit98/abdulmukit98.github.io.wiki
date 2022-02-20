@@ -10,6 +10,9 @@ sudo mount -t vboxsf Transmit share
 ```
 sudo service vsftpd restart
 
+if write enable denied
+    in /etc/vsftpd.conf
+    uncomment write_enable=YES
 ```
 
 ### port forwarding
