@@ -27,6 +27,9 @@ git checkout -b "new branch name"
 to go to a branch
    git checkout "branch name"
 
+list of branch
+    git branch -a
+
 Checkout -b will create a new branch, without -b and you switch to an existing branch
 ```
 ### Check status
