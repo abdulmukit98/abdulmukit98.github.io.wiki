@@ -83,10 +83,5 @@ in git repository
 
 ### image resize
 ```
-![](https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png | width=100)
-
-![](https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png =250x250)
-
 <a href="url"><img src="http://url.to/image.png" align="left" height="48" width="48" ></a>
-
 ```
