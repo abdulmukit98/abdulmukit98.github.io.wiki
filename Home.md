@@ -14,3 +14,6 @@
     * [My Octocat](https://myoctocat.com/)
     * [Octodex](https://octodex.github.com/)
 * [Emoji](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md)
+* badges
+    * https://www.youtube.com/watch?v=Dl-ekLb4quE
+    * https://shields.io/
