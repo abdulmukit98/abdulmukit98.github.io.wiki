@@ -13,3 +13,4 @@
 * Octocat
     * [My Octocat](https://myoctocat.com/)
     * [Octodex](https://octodex.github.com/)
+* [Emoji](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md)
