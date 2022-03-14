@@ -8,7 +8,7 @@
 
 
 ### Referrals
-* [**Markdown Format**](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+* [Markdown Syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 * [Enhanced profile](https://www.sitepoint.com/github-profile-readme/)
 * Octocat
     * [My Octocat](https://myoctocat.com/)
