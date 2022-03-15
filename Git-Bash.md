@@ -12,6 +12,18 @@ git config credential.helper store
 
 ```
 
+### Create a repository
+
+```
+touch README.md
+git init
+git add README.md
+git commit -m "first commit"
+git remote add origin git@github.com:alexpchin/<reponame>.git
+git push -u origin master
+```
+
+
 ### Clone a repository
 ```
 git clone "repository url"
@@ -89,3 +101,5 @@ in git repository
 
 <img src="http://url.to/image.png" align="left" height="48" width="48" >
 ```
+
+
