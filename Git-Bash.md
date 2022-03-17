@@ -34,7 +34,12 @@ list of branch
     git branch -a
 
 Checkout -b will create a new branch, without -b and you switch to an existing branch
+
+transfer Head in a branch
+    git symbolic-ref refs/remotes/origin/HEAD refs/remotes/origin/main
+
 ```
+
 ### Check status
 check what change is made
 ```
