@@ -92,3 +92,11 @@ in git repository
 ```
 
 
+### host ssl conflict
+```
+git config --global http.sslVerify "false"
+```
+
+
+
+<br><br><br><br>
